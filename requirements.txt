@@ -5,7 +5,7 @@ bing_image_downloader
 bs4
 deepai
 # JavaScript runtime used by yt-dlp for current YouTube extraction.
-deno==2.9.8
+deno==2.9.9
 edge-tts
 gitpython
 gradio_client==2.6.0
